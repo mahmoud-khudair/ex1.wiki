@@ -16,7 +16,7 @@ this platform can be used by both student and instructor but both have deferent 
 
 
 # how to submit a task
-1. first find the task on the left of the home page <img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20124121.png>
+1. first find the task on the right of the home page under the timeline section <img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20124121.png>
 2. click on add submission 
 3. drag and drop a file or chose a file but it has to be either a pdf or a word and doesn't exceed 250 MB
 4. then press save changes 
