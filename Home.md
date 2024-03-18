@@ -9,13 +9,13 @@ edugate is an online platform that is designed for e-learning to manage tasks an
 this platform can be used by both student and instructor but both have deferent permission . 
 
 
-#how to login
+# how to login
 1. search for edugate on search engine https://edugate.asu.edu.jo/my/
 2. then select ASU Account
 3. enter your email and password provided by the university 
 
 
-#how to submit a task
+# how to submit a task
 1. first find the task on the left of the home page
 2.click on add submission 
 3.darg and drop a file or chose a file but it has to be either a pdf or a word and doesn't exceed 250 MB
