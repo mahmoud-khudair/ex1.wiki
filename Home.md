@@ -21,5 +21,6 @@ this platform can be used by both student and instructor but both have deferent 
 2. chose the task you want to submit 
 <img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20124337.png>
 3. click on add submission 
+<img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20124614.png>
 4. drag and drop a file or chose a file but it has to be either a pdf or a word and doesn't exceed 250 MB
 5. then press save changes 
