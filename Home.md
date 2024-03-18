@@ -1,7 +1,7 @@
 # Table of content
-1. [what is edugate](# What-is-edugate)
-2. [how to login to edugate](# Heading-2)
-3. [how to submit a task](# heading-3)
+1. [what is edugate](#What-is-edugate)
+2. [how to login to edugate](#Heading-2)
+3. [how to submit a task](#heading-3)
 
 
 # What is edugate
