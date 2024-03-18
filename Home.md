@@ -10,7 +10,7 @@ this platform can be used by both student and instructor but both have deferent 
 
 
 # how to login
-1. search for edugate on search engine https://edugate.asu.edu.jo/my/
+1. search for edugate on search engine https://edugate.asu.edu.jo/login/index.php
 2. then select ASU Account
 3. enter your email and password provided by the university 
 
