@@ -17,6 +17,6 @@ this platform can be used by both student and instructor but both have deferent 
 
 # how to submit a task
 1. first find the task on the left of the home page
-2.click on add submission 
-3.darg and drop a file or chose a file but it has to be either a pdf or a word and doesn't exceed 250 MB
+2. click on add submission 
+3. drag and drop a file or chose a file but it has to be either a pdf or a word and doesn't exceed 250 MB
 4. then press save changes 
