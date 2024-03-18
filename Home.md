@@ -12,7 +12,7 @@ this platform can be used by both student and instructor but both have deferent 
 # how to login
 1. search for edugate on search engine https://edugate.asu.edu.jo/login/index.php <img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20123726.png>
 2. then select ASU Account <img src=
-3. enter your email and password provided by the university 
+3. enter your email and password provided by the university <img src=https://github.com/mahmoud-khudair/ex1/blob/main/Screenshot%202024-03-06%20125255.png>
 
 
 # how to submit a task
